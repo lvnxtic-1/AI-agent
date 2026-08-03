@@ -1,0 +1,56 @@
+# Core
+customtkinter==5.2.2
+CTkMessagebox==2.7
+Pillow==11.1.0
+
+# Voice & Speech
+pyttsx3==2.90
+SpeechRecognition==3.10.1
+audioop-lts==0.2.2
+numpy==2.1.3
+
+# AI & LLM
+requests==2.32.3
+
+# Automation
+pyautogui==0.9.54
+pyperclip==1.9.0
+keyboard==0.13.5
+pygetwindow==0.0.9
+
+# System Monitoring
+psutil==6.1.0
+
+# Vision
+opencv-python==4.11.0.86
+
+# Database & Storage
+cryptography==49.0.0
+
+# Utilities
+python-dotenv==1.0.1
+schedule==1.2.2
+pydantic==2.9.2
+rich==13.9.2
+loguru==0.7.2
+
+# ── Optional / Heavy dependencies (install separately when needed) ─────────
+# Ollama (recommended for local AI): download from https://ollama.ai, then:
+#   ollama pull llama3.2
+#
+# Faster-Whisper (better offline speech-to-text):
+#   pip install faster-whisper==1.1.0
+#
+# PyAudio (microphone capture; requires a wheel for your Python version):
+#   pip install PyAudio==0.2.14
+#
+# ChromaDB + sentence-transformers (long-term semantic memory):
+#   pip install chromadb==0.5.15
+#   pip install sentence-transformers==2.7.0
+#
+# face_recognition (face authentication; requires dlib):
+#   pip install face_recognition
+#
+# LangChain (advanced LLM tooling):
+#   pip install langchain langchain-community
+
